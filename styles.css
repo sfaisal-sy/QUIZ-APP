@@ -1,0 +1,149 @@
+/* ── PAGE BACKGROUND ───────────────────────────────────────
+   Centers everything and gives the page a light grey bg.
+   min-height: 100vh means it fills the full screen height. */
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ── QUIZ CARD ─────────────────────────────────────────────
+   The white box that holds everything.
+   max-width keeps it readable on wide screens. */
+#quiz-container, #result-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* ── PROGRESS BAR TRACK ────────────────────────────────────
+   The grey "track" behind the purple fill bar. */
+.progress-track {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 99px;
+  margin-bottom: 1.5rem;
+}
+
+/* ── PROGRESS BAR FILL ─────────────────────────────────────
+   The purple fill. JS will update its width dynamically
+   e.g. style="width: 40%" for question 2 of 5. */
+.progress-fill {
+  height: 8px;
+  background-color: #534AB7;
+  border-radius: 99px;
+  transition: width 0.4s ease; /* smooth animation on change */
+}
+
+/* ── PROGRESS LABEL ────────────────────────────────────────
+   "Question 2 of 5" text above the bar. */
+#progress-text {
+  font-size: 13px;
+  color: #6c757d;
+  margin-bottom: 6px;
+}
+
+/* ── QUESTION TEXT ─────────────────────────────────────────
+   The actual question shown to the user. */
+#question-text {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* ── OPTION BUTTONS ────────────────────────────────────────
+   Each answer choice is a full-width left-aligned button.
+   We reset Bootstrap's default button look here. */
+.option-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #f8f9fa;
+  border: 1.5px solid #dee2e6;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #1a1a2e;
+  cursor: pointer;
+  transition: all 0.15s ease; /* smooth hover effect */
+}
+
+.option-btn:hover {
+  border-color: #534AB7;
+  color: #534AB7;
+  background: #f0effe;
+}
+
+/* ── SELECTED STATE ─────────────────────────────────────────
+   When the user clicks an option, JS adds this class.
+   Purple border + light purple background. */
+.option-btn.selected {
+  border-color: #534AB7;
+  background-color: #EEEDFE;
+  color: #3C3489;
+}
+
+/* ── CORRECT / WRONG FEEDBACK ───────────────────────────────
+   JS adds these classes AFTER the answer is checked.
+   Green = correct, Red = wrong. */
+.option-btn.correct {
+  border-color: #198754;
+  background-color: #d1e7dd;
+  color: #0f5132;
+}
+
+.option-btn.wrong {
+  border-color: #dc3545;
+  background-color: #f8d7da;
+  color: #842029;
+}
+
+/* ── NEXT BUTTON ─────────────────────────────────────────── */
+#next-btn {
+  width: 100%;
+  padding: 13px;
+  background-color: #534AB7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#next-btn:hover {
+  background-color: #3C3489;
+}
+
+/* ── RESULT SCREEN ───────────────────────────────────────── */
+#result-container {
+  text-align: center;
+}
+
+#score-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #534AB7;
+  margin: 1rem 0;
+}
+
+#restart-btn {
+  background-color: #534AB7;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
