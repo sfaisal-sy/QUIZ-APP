@@ -2,24 +2,26 @@
    Centers everything and gives the page a light grey bg.
    min-height: 100vh means it fills the full screen height. */
 body {
-  background-color: #f0f2f5;
+  background-color: #0e121a;
   display: flex;
   justify-content: center;   /* center horizontally */
   align-items: center;       /* center vertically */
   min-height: 100vh;
   font-family: 'Segoe UI', sans-serif;
+  color: beige;
 }
 
 /* ── QUIZ CARD ─────────────────────────────────────────────
    The white box that holds everything.
    max-width keeps it readable on wide screens. */
 #quiz-container, #result-container {
-  background: #ffffff;
+  background: #2b1f1f;
   border-radius: 16px;
   padding: 2rem;
   width: 100%;
   max-width: 520px;
   box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+   color: beige;
 }
 
 /* ── PROGRESS BAR TRACK ────────────────────────────────────
@@ -45,7 +47,7 @@ body {
    "Question 2 of 5" text above the bar. */
 #progress-text {
   font-size: 13px;
-  color: #6c757d;
+  color: #d5dbe0;
   margin-bottom: 6px;
 }
 
@@ -54,7 +56,7 @@ body {
 #question-text {
   font-size: 1.15rem;
   font-weight: 600;
-  color: #1a1a2e;
+  color: #b8b8c9;
   margin-bottom: 1.5rem;
   line-height: 1.5;
 }
@@ -66,13 +68,13 @@ body {
   display: block;
   width: 100%;
   text-align: left;
-  background: #f8f9fa;
+  background: #2b3844;
   border: 1.5px solid #dee2e6;
   border-radius: 10px;
   padding: 12px 16px;
   margin-bottom: 10px;
   font-size: 15px;
-  color: #1a1a2e;
+  color: #aeaec4;
   cursor: pointer;
   transition: all 0.15s ease; /* smooth hover effect */
 }

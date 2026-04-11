@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ - APP</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+ <div id="quiz-container">
+
+    <!-- Progress label: "Question 1 of 5" -->
+    <p id="progress-text">Question 1 of 5</p>
+
+    <!-- Progress bar: track + fill -->
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill" style="width: 20%;"></div>
+    </div>
+
+    <!-- Question -->
+    <h2 id="question-text">Question goes here</h2>
+
+    <!-- 4 option buttons — Bootstrap "d-grid" stacks them vertically -->
+     
+    <div id="options-container" class="d-grid gap-2">
+      <button class="option-btn">Option A</button>
+      <button class="option-btn">Option B</button>
+      <button class="option-btn">Option C</button>
+      <button class="option-btn">Option D</button>
+    </div>
+
+    <button id="next-btn">Next Question →</button>
+
+  </div>
+
+  <!-- Result screen (hidden at start) -->
+  <div id="result-container" style="display: none;">
+    <h2>Quiz Complete!</h2>
+    <p id="score-text">You scored 4 out of 5</p>
+    <button id="restart-btn">Play Again</button>
+  </div>
+    
+
+
+    <script src="bootstrap.min.js"></script>
+</body>
+</html>
